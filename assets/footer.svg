@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Built to hold up. Atlanta, 2026. Next build loading.">
+  <style>
+    .m { font-family: 'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; font-size: 13px; letter-spacing: 1.6px; fill: #9a9a9a; }
+    .c { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .c { animation: none; } }
+  </style>
+  <rect width="1200" height="64" rx="10" fill="#0b0b0b"/>
+  <rect x="0.5" y="0.5" width="1199" height="63" rx="10" fill="none" stroke="#242424"/>
+  <text x="600" y="38" class="m" text-anchor="middle">BUILT TO HOLD UP  /  ATL — 2026  /  NEXT BUILD LOADING<tspan fill="#c8ff00" class="c">_</tspan></text>
+</svg>
