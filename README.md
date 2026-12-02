@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://julianyankah.com"><img src="./assets/banner.svg" alt="Hey, I'm Julian Yankah. Software engineer based in Atlanta. Production systems and applied AI." width="100%"></a>
+  <a href="https://julianyankah.com"><img src="./assets/banner-v2.svg" alt="Hey, I'm Julian Yankah. Software engineer based in Atlanta. Production systems and applied AI." width="100%"></a>
 </p>
 
 <p align="center">
