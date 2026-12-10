@@ -15,7 +15,7 @@ I'm a Ghanaian-American software engineer from Mableton, Georgia. By day I'm a *
 
 I like software that holds up past the demo.
 
-> **Current quest:** agentic AI on AWS: Amazon Bedrock, Guardrails, retrieval, MCP, and evaluations that prove it works.
+> **Latest build:** [IRROPS Assistant](https://github.com/yankah-julian/irrops-assistant), an agent on Amazon Bedrock AgentCore with Guardrails, retrieval, MCP, and evaluations that prove it works.
 
 ### `02 /` Stack
 
@@ -27,6 +27,7 @@ I like software that holds up past the demo.
   <img alt="React Native" src="https://img.shields.io/badge/React_Native_(Expo)-0b0b0b?style=flat-square&logo=expo&logoColor=c8ff00">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-0b0b0b?style=flat-square&logo=nextdotjs&logoColor=c8ff00">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-0b0b0b?style=flat-square&logo=nodedotjs&logoColor=c8ff00">
+  <img alt="Amazon Bedrock" src="https://img.shields.io/badge/Amazon_Bedrock-0b0b0b?style=flat-square&logo=amazonwebservices&logoColor=c8ff00">
   <img alt="AWS Lambda" src="https://img.shields.io/badge/AWS_Lambda-0b0b0b?style=flat-square&logo=awslambda&logoColor=c8ff00">
   <img alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-0b0b0b?style=flat-square&logo=amazondynamodb&logoColor=c8ff00">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-0b0b0b?style=flat-square&logo=supabase&logoColor=c8ff00">
@@ -34,14 +35,30 @@ I like software that holds up past the demo.
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-0b0b0b?style=flat-square&logo=githubactions&logoColor=c8ff00">
 </p>
 
-<sub>Learning now: Amazon Bedrock · Guardrails · MCP · LLM evaluation</sub>
+<sub>Also: Bedrock AgentCore · Guardrails · Strands Agents · MCP · RAG · LLM evaluation · FastAPI</sub>
 
 ### `03 /` Selected work
 
 <sub>Click a project to expand it.</sub>
 
+<details open>
+<summary><b>01 — IRROPS ASSISTANT</b> &nbsp;·&nbsp; <code>DEPLOYED · AMAZON BEDROCK AGENTCORE</code></summary>
+<br>
+
+An agent that answers airline-disruption questions (delays, cancellations, refunds, bumping) from U.S. DOT regulations, with a citation for every rule it states.
+
+- Claude on Amazon Bedrock with Strands Agents; retrieval over a vector index of 14 CFR; flight tools served over MCP
+- Bedrock Guardrails on input and output, tuned over five versions: 16 of 17 attacks blocked
+- Evaluation set with an LLM judge, which caught a retrieval bug that gave a wrong compensation amount
+- Deployed on AgentCore Runtime with a least-privilege IAM role; load test of 120 requests, 0 errors, 5.4 s median, $0.024 per answer
+- 55 tests in GitHub Actions CI
+
+→ [Repository](https://github.com/yankah-julian/irrops-assistant)
+
+</details>
+
 <details>
-<summary><b>01 — CRUZ CO</b> &nbsp;·&nbsp; <code>PUBLISHED · iOS + ANDROID</code></summary>
+<summary><b>02 — CRUZ CO</b> &nbsp;·&nbsp; <code>PUBLISHED · iOS + ANDROID</code></summary>
 <br>
 
 A delivery and non-emergency medical transport platform: customer app, driver app, admin dashboard, one backend. **Sole developer**, built for a client through Simpl-E.
@@ -56,7 +73,7 @@ Client code is private. &nbsp;→ [Case study](https://julianyankah.com/work/cru
 </details>
 
 <details>
-<summary><b>02 — LOTSPOTTER</b> &nbsp;·&nbsp; <code>KSU CAPSTONE · 2023</code></summary>
+<summary><b>03 — LOTSPOTTER</b> &nbsp;·&nbsp; <code>KSU CAPSTONE · 2023</code></summary>
 <br>
 
 Real-time parking vacancy detection. I led the five-person team and built the AWS backend: Python Lambda functions behind API Gateway and the DynamoDB occupancy model. Teammates built the Raspberry Pi + OpenCV detection and the React Native app. We demoed it live at the KSU Computing Showcase and earned a funding offer.
@@ -66,24 +83,16 @@ Real-time parking vacancy detection. I led the five-person team and built the AW
 </details>
 
 <details>
-<summary><b>03 — FRAUD SIGNALS</b> &nbsp;·&nbsp; <code>PRODUCTION · CONFIDENTIAL</code></summary>
+<summary><b>04 — FRAUD SIGNALS</b> &nbsp;·&nbsp; <code>PRODUCTION · CONFIDENTIAL</code></summary>
 <br>
 
 At Associated Credit Union I co-built an in-house AI pattern-recognition system that flags suspicious and unusual account activity for frontline review before escalation. It's confidential, so it's described here rather than shown. Happy to talk through the approach.
 
 </details>
 
-<details>
-<summary><b>04 — IRROPS ASSISTANT</b> &nbsp;·&nbsp; <code>IN PROGRESS</code></summary>
-<br>
-
-An agent for airline-disruption questions: Amazon Bedrock with Guardrails, retrieval over public U.S. DOT material, a read-only MCP tool server over synthetic flight data, and an evaluation suite with cost and latency tracking. The repo goes public when there's something real to show.
-
-</details>
-
 ### `04 /` Currently
 
-- 🛠 Building the IRROPS Assistant on AWS
+- 🛠 Polishing the IRROPS Assistant on AWS
 - 🏋️ Training for HYROX
 - 🎥 Helping run the livestream on Eagles Chapel's media team
 - 📖 Reading *American Psycho* (jury's still out)
